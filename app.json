@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "VideoApp",
+    "slug": "videoapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": { "supportsTablet": false },
+    "android": { "adaptiveIcon": { "backgroundColor": "#0F0F0F" } },
+    "plugins": ["expo-av"]
+  }
+}
